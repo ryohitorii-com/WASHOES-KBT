@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WASHOES - Jasa laundry sepatu profesional di Surabaya. Layanan pick-up & delivery, Basic Clean mulai Rp30.000. Garansi kepuasan 100%.">
+    <meta name="keywords" content="Laundry sepatu Surabaya, Cuci sepatu Surabaya, Jasa cleaning sepatu, Restore sepatu Surabaya, WASHOES">
+    <title>WASHOES - Professional Shoe Care & Restoration Service Surabaya</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #1E3A8A;
+            --secondary-color: #10B981;
+            --accent-color: #F59E0B;
+            --text-dark: #1F2937;
+            --text-light: #6B7280;
+            --bg-light: #F9FAFB;
+            --white: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo i {
+            margin-right: 10px;
+            color: var(--secondary-color);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-color);
+        }
+
+        .cta-button {
+            background: var(--secondary-color);
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .cta-button:hover {
+            background: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--text-dark);
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 120px 0 80px;
+            margin-top: 70px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--accent-color);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            padding: 1rem 2rem;
+            border: 2px solid white;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary-color);
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 0;
+            background: var(--bg-light);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2.5rem;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .service-card.featured {
+            border: 2px solid var(--secondary-color);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin: 1rem 0;
+        }
+
+        .service-features {
+            list-style: none;
+            margin: 1.5rem 0;
+            text-align: left;
+        }
+
+        .service-features li {
+            padding: 0.5rem 0;
+            display: flex;
+            align-items: center;
+            color: var(--text-light);
+        }
+
+        .service-features li i {
+            color: var(--secondary-color);
+            margin-right: 10px;
+        }
+
+        .estimation {
+            background: linear-gradient(135deg, var(--accent-color), #f59e0be6);
+            padding: 0.7rem 1.2rem;
+            border-radius: 20px;
+            display: inline-block;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: white;
+            font-weight: 600;
+        }
+
+        .estimation i {
+            margin-right: 5px;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .step-card {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            background: var(--secondary-color);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 auto 1.5rem;
+        }
+
+        .step-card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .step-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .step-card:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            top: 30px;
+            right: -1rem;
+            width: calc(100% - 60px);
+            height: 2px;
+            background: linear-gradient(90deg, var(--secondary-color), transparent);
+        }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 80px 0;
+            background: var(--bg-light);
+        }
+
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.7rem 1.5rem;
+            border: 2px solid var(--primary-color);
+            background: white;
+            color: var(--primary-color);
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .before-after {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            position: relative;
+        }
+
+        .before-after img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        /* Special container for before image with overlay effect */
+        .before-img-container {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .before-img-container img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        /* Overlay effect only on shoe area (center) */
+        .before-img-container::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(
+                ellipse at center,
+                rgba(139, 92, 56, 0.45) 0%,
+                rgba(90, 60, 40, 0.35) 35%,
+                rgba(50, 35, 25, 0.25) 50%,
+                rgba(0, 0, 0, 0.1) 65%,
+                transparent 80%
+            );
+            mix-blend-mode: multiply;
+            pointer-events: none;
+        }
+
+        /* Additional dirt texture effect */
+        .before-img-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 40% 60%, rgba(80, 60, 40, 0.3) 0%, transparent 40%),
+                radial-gradient(circle at 60% 40%, rgba(100, 70, 45, 0.25) 0%, transparent 35%),
+                radial-gradient(circle at 50% 50%, rgba(70, 50, 30, 0.2) 0%, transparent 50%);
+            filter: blur(1px);
+            mix-blend-mode: darken;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .before-after .label {
+            position: absolute;
+            top: 10px;
+            padding: 5px 15px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border-radius: 20px;
+            z-index: 2;
+        }
+
+        .before-after .label.before {
+            left: 10px;
+            background: #991B1B;
+        }
+
+        .before-after .label.after {
+            right: 10px;
+            background: var(--secondary-color);
+        }
+
+        .gallery-item-info {
+            padding: 1.5rem;
+        }
+
+        .gallery-item-info h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .gallery-item-info p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Why Choose Us */
+        .why-choose {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .feature-icon {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 1.5rem;
+        }
+
+        .feature-card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* Trust Badges */
+        .trust-badges {
+            padding: 60px 0;
+            background: var(--bg-light);
+        }
+
+        .badges-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .badge-item {
+            text-align: center;
+        }
+
+        .badge-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .badge-label {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 80px 0;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .contact-info h3 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: start;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-item i {
+            margin-right: 1rem;
+            font-size: 1.2rem;
+            margin-top: 5px;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 2px solid #E5E7EB;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .submit-btn {
+            background: var(--secondary-color);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            background: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+
+        .footer-section p,
+        .footer-section li {
+            margin-bottom: 0.5rem;
+            opacity: 0.9;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary-color);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            background: rgba(255,255,255,0.1);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--secondary-color);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 2rem;
+            text-align: center;
+            opacity: 0.8;
+        }
+
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            z-index: 999;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background-color: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0,0,0,0.05);
+                padding: 2rem 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .services-grid,
+            .steps-grid,
+            .gallery-grid,
+            .features-grid,
+            .badges-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .step-card:not(:last-child)::after {
+                display: none;
+            }
+
+            .contact-content,
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .services-grid,
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .steps-grid,
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">
+                <i class="fas fa-shoe-prints"></i>
+                WASHOES
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#how">How It Works</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="https://wa.me/628xxxxxxxxxx" class="cta-button"><i class="fab fa-whatsapp"></i> Order via WhatsApp</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Premium Shoe Cleaning & Restoration Service in Surabaya</h1>
+                    <p>Pick-up & Delivery | Professional Treatment | 100% Satisfaction Guaranteed</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn-primary">
+                            <i class="fas fa-calendar-check"></i> Order Now
+                        </a>
+                        <a href="#services" class="btn-secondary">View Services</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Clean Shoes">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section dengan semua card memiliki border hijau -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Instant Services</h2>
+                <p>Choose the perfect treatment for your beloved shoes - Fast & Professional</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card featured">
+                    <div class="service-icon">🧼</div>
+                    <h3>INSTANT BASIC CLEAN</h3>
+                    <div class="price">Rp 30.000</div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Deep cleaning upper & midsole</li>
+                        <li><i class="fas fa-check"></i> Pembersihan sol dalam</li>
+                        <li><i class="fas fa-check"></i> Basic deodorizing</li>
+                        <li><i class="fas fa-check"></i> Standard packaging</li>
+                    </ul>
+                    <div class="estimation">
+                        <i class="fas fa-bolt"></i> 3 jam
+                    </div>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-icon">🔧</div>
+                    <h3>INSTANT REPAIR</h3>
+                    <div class="price">Rp 45.000</div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Semua dari Basic Clean</li>
+                        <li><i class="fas fa-check"></i> Perbaikan minor (lem, jahitan)</li>
+                        <li><i class="fas fa-check"></i> Penggantian tali sepatu</li>
+                        <li><i class="fas fa-check"></i> Touch-up warna</li>
+                    </ul>
+                    <div class="estimation">
+                        <i class="fas fa-bolt"></i> 6 jam
+                    </div>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-icon">✨</div>
+                    <h3>INSTANT DEEP RESTORE</h3>
+                    <div class="price">Rp 75.000</div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Semua dari Repair</li>
+                        <li><i class="fas fa-check"></i> Unyellowing treatment</li>
+                        <li><i class="fas fa-check"></i> Repaint/recoloring</li>
+                        <li><i class="fas fa-check"></i> Water repellent coating</li>
+                        <li><i class="fas fa-check"></i> Premium packaging</li>
+                    </ul>
+                    <div class="estimation">
+                        <i class="fas fa-bolt"></i> 12 jam
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Simple steps to get your shoes looking brand new</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h4>Book</h4>
+                    <p>Order via website atau WhatsApp</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h4>Pick-up</h4>
+                    <p>Tim kami jemput sepatu Anda</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h4>Treatment</h4>
+                    <p>Professional cleaning process</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h4>Delivery</h4>
+                    <p>Antar kembali dalam kondisi prima</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section dengan efek kotor yang terfokus pada sepatu -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Work Gallery</h2>
+                <p>See the amazing transformations we've done</p>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Sneakers</button>
+                <button class="filter-btn">Leather</button>
+                <button class="filter-btn">Canvas</button>
+                <button class="filter-btn">Suede</button>
+            </div>
+            <div class="gallery-grid">
+                <!-- Nike Air Max -->
+                <div class="gallery-item">
+                    <div class="before-after">
+                        <div class="before-img-container">
+                            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=300" alt="Before">
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=300" alt="After">
+                        <span class="label before">Before</span>
+                        <span class="label after">After</span>
+                    </div>
+                    <div class="gallery-item-info">
+                        <h4>Nike Air Max 90</h4>
+                        <p>Instant Deep Restore Service</p>
+                    </div>
+                </div>
+
+                <!-- White Sneakers -->
+                <div class="gallery-item">
+                    <div class="before-after">
+                        <div class="before-img-container">
+                            <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=300" alt="Before">
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=300" alt="After">
+                        <span class="label before">Before</span>
+                        <span class="label after">After</span>
+                    </div>
+                    <div class="gallery-item-info">
+                        <h4>Adidas Ultra Boost</h4>
+                        <p>Instant Basic Clean Service</p>
+                    </div>
+                </div>
+
+                <!-- Vans -->
+                <div class="gallery-item">
+                    <div class="before-after">
+                        <div class="before-img-container">
+                            <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=300" alt="Before">
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=300" alt="After">
+                        <span class="label before">Before</span>
+                        <span class="label after">After</span>
+                    </div>
+                    <div class="gallery-item-info">
+                        <h4>Vans Old Skool</h4>
+                        <p>Instant Repair Service</p>
+                    </div>
+                </div>
+
+                <!-- Nike Jordan -->
+                <div class="gallery-item">
+                    <div class="before-after">
+                        <div class="before-img-container">
+                            <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?w=300" alt="Before">
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?w=300" alt="After">
+                        <span class="label before">Before</span>
+                        <span class="label after">After</span>
+                    </div>
+                    <div class="gallery-item-info">
+                        <h4>Nike Jordan 1</h4>
+                        <p>Instant Deep Restore Service</p>
+                    </div>
+                </div>
+
+                <!-- Nike Air Zoom -->
+                <div class="gallery-item">
+                    <div class="before-after">
+                        <div class="before-img-container">
+                            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=300" alt="Before">
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=300" alt="After">
+                        <span class="label before">Before</span>
+                        <span class="label after">After</span>
+                    </div>
+                    <div class="gallery-item-info">
+                        <h4>Nike Air Zoom</h4>
+                        <p>Instant Basic Clean Service</p>
+                    </div>
+                </div>
+
+                <!-- New Balance -->
+                <div class="gallery-item">
+                    <div class="before-after">
+                        <div class="before-img-container">
+                            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=300" alt="Before">
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=300" alt="After">
+                        <span class="label before">Before</span>
+                        <span class="label after">After</span>
+                    </div>
+                    <div class="gallery-item-info">
+                        <h4>New Balance 574</h4>
+                        <p>Instant Repair Service</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose WASHOES</h2>
+                <p>We're committed to providing the best shoe care service in Surabaya</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h4>Free Pick-up & Delivery</h4>
+                    <p>Gratis antar jemput untuk minimal 2 pasang sepatu di area Surabaya</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h4>Experienced Specialists</h4>
+                    <p>Tim profesional dengan pengalaman lebih dari 5 tahun</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h4>Premium Products</h4>
+                    <p>Menggunakan produk berkualitas tinggi dan ramah lingkungan</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>100% Satisfaction</h4>
+                    <p>Garansi kepuasan atau uang kembali</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h4>Real-time Tracking</h4>
+                    <p>Pantau status sepatu Anda secara real-time</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h4>Member Benefits</h4>
+                    <p>Dapatkan diskon eksklusif untuk member setia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="trust-badges">
+        <div class="container">
+            <div class="badges-grid">
+                <div class="badge-item">
+                    <div class="badge-number">500+</div>
+                    <div class="badge-label">Sepatu Restored</div>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-number">4.9⭐</div>
+                    <div class="badge-label">Rating Google</div>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-number">100%</div>
+                    <div class="badge-label">Safe Materials</div>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-number">24/7</div>
+                    <div class="badge-label">Customer Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>Jalan Tegal Mulyorejo Baru No. 99<br>
+                            Kejawaan Putih Tamba, Mulyorejo<br>
+                            Surabaya, Jawa Timur</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+62 812-3456-7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@washoes.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Senin - Sabtu: 09.00 - 20.00<br>
+                            Minggu: 10.00 - 18.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3 style="color: var(--primary-color); margin-bottom: 1.5rem;">Order Form</h3>
+                    <form>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nama Lengkap</label>
+                                <input type="text" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label>WhatsApp</label>
+                                <input type="tel" placeholder="08123456789" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Alamat Pick-up</label>
+                            <textarea rows="2" placeholder="Alamat lengkap untuk penjemputan" required></textarea>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Jenis Sepatu</label>
+                                <select required>
+                                    <option value="">Pilih jenis</option>
+                                    <option>Sneakers</option>
+                                    <option>Leather</option>
+                                    <option>Canvas</option>
+                                    <option>Suede</option>
+                                    <option>Boots</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Service</label>
+                                <select required>
+                                    <option value="">Pilih service</option>
+                                    <option>Instant Basic Clean - Rp 30.000</option>
+                                    <option>Instant Repair - Rp 45.000</option>
+                                    <option>Instant Deep Restore - Rp 75.000</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Catatan (Optional)</label>
+                            <textarea rows="2" placeholder="Informasi tambahan tentang sepatu Anda"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Submit Order
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>WASHOES</h4>
+                    <p>Professional Shoe Care & Restoration Service di Surabaya. Kami berkomitmen memberikan perawatan terbaik untuk sepatu kesayangan Anda.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Instant Basic Clean</a></li>
+                        <li><a href="#">Instant Repair</a></li>
+                        <li><a href="#">Instant Deep Restore</a></li>
+                        <li><a href="#">Member Program</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WASHOES. All Rights Reserved. Made with ❤️ in Surabaya</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/628123456789?text=Halo%20WASHOES,%20saya%20ingin%20order%20jasa%20laundry%20sepatu" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    navMenu.classList.remove('active');
+                }
+            });
+        });
+
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 5px 20px rgba(0,0,0,0.1)';
+            } else {
+                header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            }
+        });
+
+        // Form Submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = {};
+            formData.forEach((value, key) => {
+                data[key] = value;
+            });
+            
+            // Here you would normally send the data to a server
+            // For now, we'll just show an alert
+            alert('Terima kasih! Order Anda telah kami terima. Tim kami akan segera menghubungi Anda via WhatsApp.');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Gallery Filter (Basic Implementation)
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                // Here you would filter the gallery items
+                // For now, it's just visual feedback
+            });
+        });
+    </script>
+</body>
+</html>
